@@ -1,0 +1,12 @@
+{
+  "name": "fund-holdings-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "collect:sample": "node scripts/collect.mjs --limit=20",
+    "start": "node scripts/server.mjs",
+    "check": "node --check scripts/collect.mjs && node --check scripts/server.mjs && node --check public/app.js"
+  }
+}
